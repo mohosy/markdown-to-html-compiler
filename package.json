@@ -1,0 +1,24 @@
+{
+  "name": "markdown-to-html-compiler",
+  "version": "1.0.0",
+  "description": "Hand-rolled Markdown compiler with an AST pipeline and zero runtime dependencies.",
+  "type": "module",
+  "bin": {
+    "mdc": "./src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "example": "node ./src/cli.js ./samples/sample.md -o ./samples/sample.html"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "markdown",
+    "compiler",
+    "parser",
+    "ast",
+    "cli"
+  ]
+}
